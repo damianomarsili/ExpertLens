@@ -1,0 +1,13 @@
+Classify each token list below (one MoE expert per item).
+Tokens may be English, Chinese, or other languages.
+Include partial/subword matches (e.g. physio, histo, sat, geo, raster, ndvi, geom, digits, math symbols).
+
+Return JSON only with one entry per expert below (same expert_id values, none omitted):
+{ "items": [ { "expert_id": <int>, "labels": [[<specialist>, ...], ...] } ] }
+Each inner list is one token's specialist tags (subset of medicine, remotesensing, math).
+Use [] for generalist--only tokens. A token may appear in multiple inner lists' domains.
+
+Experts:
+  expert_id=<expert ID> tokens=[<10 decoded tokens>]
+  expert_id=<expert ID> tokens=[<10 decoded tokens>]
+  ...

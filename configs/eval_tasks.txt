@@ -1,0 +1,1 @@
+path_vqa,vqa_rad,slake,mathvista_testmini,mathvision_testmini,mmk12,rsvqa_lr,rsvqa_hr,hrvqa,rsvlm_qa
