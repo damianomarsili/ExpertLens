@@ -76,6 +76,10 @@ In both cases, results are saved under `outputs/evals/`.
 ## 📚 Citation
 If you found our work useful, please consider citing:
 ```bibtex
-@article{
+@article{marsili2026expertlens,
+  title   = {Harnessing Domain Specialists in Multimodal Mixture-of-Experts for Efficient Adaptation},
+  author  = {Marsili, Damiano and Kang, Raphi and Mehta, Aditya and Perona, Pietro and Gkioxari, Georgia},
+  journal = {arXiv preprint arXiv:2610.02123},
+  year    = {2026}
 }
 ```
