@@ -4,9 +4,9 @@ This is the code for the paper: [Harnessing Domain Specialists in Multimodal Mix
 
 
 <div align="center">
-  <a href=""><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
+  <a href="https://arxiv.org/abs/2610.02123"><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
   <a href='https://glab-caltech.github.io/expertlens/'><img src='https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-  <a href='https://huggingface.co/collections/glab-caltech/twin'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-purple'></a>
+  <a href='https://huggingface.co/collections/glab-caltech/expertlens'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-purple'></a>
 </div>
 
 ## 🚀 Quickstart
